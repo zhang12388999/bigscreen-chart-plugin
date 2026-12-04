@@ -1,6 +1,7 @@
-# 大屏图表生成器 (BigScreen Chart) — 安装与使用指南
+<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/0604c2bd-931a-4247-a836-becb967d3611" /># 大屏图表生成器 (BigScreen Chart) — 安装与使用指南
 
 专为《定制大屏设计规范》打造的本地 Figma 插件，纯离线运行、无需安装 Node.js 或任何依赖环境，解压即可直接在 Figma 桌面端导入使用。
+<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/ff55eb67-ad00-4ff8-b0c3-7ac31beeaeb1" />
 
 ## 一、插件包目录说明
 
@@ -22,6 +23,9 @@ bigscreen-chart-plugin/
 ## 二、安装步骤（仅需 3 步，约 30 秒）
 
 > **前提条件**：请使用 **Figma 桌面端（Desktop App，Windows / macOS 均可）**，Figma 网页版（浏览器）不支持导入本地开发插件。
+> 想要使用原生变量绑定需要提前引用定制大屏组件库
+<img width="377" height="292" alt="image" src="https://github.com/user-attachments/assets/02d00edd-5adc-4625-8f71-c88a0314f20f" />
+
 
 ### 第 1 步：解压并放到固定目录
 将压缩包 `大屏图表生成器-Figma插件-v1.0.0.zip` 解压到一个**不会随意删除或移动**的本地文件夹（例如：`Documents/FigmaPlugins/bigscreen-chart-plugin` 或 `D:\FigmaPlugins\bigscreen-chart-plugin`）。
