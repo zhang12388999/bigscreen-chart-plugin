@@ -1,0 +1,16 @@
+{
+  "name": "bigscreen-chart-plugin",
+  "version": "1.0.0",
+  "description": "定制大屏设计规范专用图表插件：支持折线/面积/分组柱/堆叠柱图、统一坐标精准对齐、4K/1K 自适应及全量变量绑定",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node test/verify.mjs"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.109.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.0"
+  }
+}

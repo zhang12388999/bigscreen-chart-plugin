@@ -1,0 +1,20 @@
+{
+  "name": "大屏图表生成器 (BigScreen Chart)",
+  "id": "bigscreen-chart-generator",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "ui": "dist/ui.html",
+  "capabilities": [],
+  "enableProposedApi": false,
+  "documentAccess": "dynamic-page",
+  "editorType": ["figma"],
+  "networkAccess": {
+    "allowedDomains": ["none"]
+  },
+  "relaunchButtons": [
+    {
+      "command": "edit",
+      "name": "编辑 / 重绘图表"
+    }
+  ]
+}
