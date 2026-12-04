@@ -1,6 +1,7 @@
 # 大屏图表生成器 (BigScreen Chart) — 安装与使用指南
 
 专为《定制大屏设计规范》打造的本地 Figma 插件，纯离线运行、无需安装 Node.js 或任何依赖环境，解压即可直接在 Figma 桌面端导入使用。
+
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/ff55eb67-ad00-4ff8-b0c3-7ac31beeaeb1" />
 
 ## 一、插件包目录说明
